@@ -1,0 +1,32 @@
+# Python temporary files
+__pycache__/
+*.pyc
+
+#virtual environment
+venv/   
+.venv/
+
+# VS Code settings
+.vscode/
+
+#Jupyter temporary files
+.ipynb_checkpoints/
+
+#Environment variables and secrets
+.env
+.env.*
+
+#Datasets
+data/raw/*
+data/processed/*
+
+#Trained Models
+models/*
+
+#Logs
+*.log
+
+# Preserve empty directories
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
